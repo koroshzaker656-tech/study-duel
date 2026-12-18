@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171326">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>STUDY DUEL</title>
+</head>
+<body>
+<div class="glow one"></div><div class="glow two"></div>
+<header class="topbar">
+  <div class="brand"><div class="mark">S<span>✦</span></div><div><b>STUDY DUEL</b><small>CREATED BY <strong>KOROSH_87Z</strong></small></div></div>
+  <div class="net" id="net"><i></i><span>آفلاین</span></div>
+</header>
+<main>
+  <section class="hello"><div><small class="eyebrow">اتاق تمرکز تو</small><h1>سلام کوروش <em>✦</em></h1><p>هر دقیقه‌ای که می‌خونی، حسابه.</p></div><div class="avatar">K</div></section>
+  <section class="stats">
+    <article class="stat mainstat"><small>مطالعه امروز</small><b id="total">۰:۰۰</b><span>ساعت : دقیقه</span></article>
+    <article class="stat"><small>امتیاز</small><b id="points">۰</b><span>هر دقیقه = ۱ امتیاز</span></article>
+    <article class="stat"><small>جلسه‌ها</small><b id="sessions">۰</b><span>ثبت‌شده</span></article>
+  </section>
+  <section class="panel timer">
+    <div class="heading"><div><small class="eyebrow">FOCUS MODE</small><h2>تایمر مطالعه</h2></div><span class="pill" id="timerState">آماده‌ای؟</span></div>
+    <div class="dial"><div><b id="clock">۰۰:۰۰:۰۰</b><small id="clockHint">زمان تمرکزت رو بساز</small></div></div>
+    <div class="actions"><button class="btn primary" id="start">▶ شروع مطالعه</button><button class="btn secondary" id="stop" disabled>■ پایان جلسه</button></div>
+    <p class="hint">حتی اگر اینترنت قطع بشه، تایمر و ثبت زمان کار می‌کنن.</p>
+  </section>
+  <section class="panel">
+    <div class="heading"><div><small class="eyebrow">MANUAL LOG</small><h2>ثبت دستی ساعت</h2></div><span class="plus">＋</span></div>
+    <p class="desc">مثلاً از ۸ تا ۹:۳۰ و بعد ۱۰:۴۵ تا ۱۱؛ همه با هم جمع می‌شن.</p>
+    <div class="fields"><label>شروع<input id="from" type="time" value="08:00"></label><label>پایان<input id="to" type="time" value="09:30"></label></div>
+    <button class="btn secondary wide" id="add">＋ ثبت بازه مطالعه</button>
+    <p class="hint" id="preview">مدت بازه: ۱ ساعت و ۳۰ دقیقه</p>
+  </section>
+  <section class="panel">
+    <div class="heading"><div><small class="eyebrow">TODAY'S JOURNAL</small><h2>گزارش امروز</h2></div><span class="pill" id="count">۰ مورد</span></div>
+    <div id="logs" class="logs"></div>
+  </section>
+  <section class="panel">
+    <div class="heading"><div><small class="eyebrow">DUEL WITH FRIENDS</small><h2>رقابت دوستانه</h2></div><span class="plus">♧</span></div>
+    <div class="friend"><div class="friendpic">K</div><div class="friendtext"><b>کوروش</b><small>مطالعه امروز: <span id="friendTotal">۰:۰۰</span></small></div><b class="rank">#۱</b></div>
+    <div class="invite"><div><b>دعوت از دوست</b><small>کد نمایشی این نسخه</small></div><code>KOROSH-87Z</code></div>
+    <button class="btn primary wide" id="invite">＋ دعوت از دوست</button>
+    <p class="hint">ذخیره آفلاین فعاله. برای اینکه دوستت از گوشی خودش آمار رو ببینه، یک‌بار باید اتصال فضای ابری راه‌اندازی بشه؛ راهنماش داخل فایل برنامه است.</p>
+  </section>
+  <footer>STUDY DUEL <span>✦</span> KOROSH_87Z</footer>
+</main>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>

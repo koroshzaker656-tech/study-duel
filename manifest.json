@@ -1,0 +1,11 @@
+{
+  "name": "Study Duel",
+  "short_name": "Study Duel",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100d1c",
+  "theme_color": "#171326",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": []
+}
